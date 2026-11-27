@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background: #32568d;
+    color: white;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #111c33;
+}
+.logo {
+    color: #aef838;
+}
+.navbar ul {
+    display:flex;
+    list-style: none;
+    gap: 30px;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.navbar a:hover {
+    color: #7538f8;
+}
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 8%;
+    gap: 40px;
+}
+.hero h3 {
+    color: #38bdf8;
+    font-size: 24px;
+}
+.hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+.hero h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+.hero p {
+    color: #cbd5e1;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0f172a;
+    padding: 15px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: white;
+    transform: translateY(-10px);
+}
+section:not(.hero) {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+.about p {
+    max-width: 650px;
+    margin: auto;
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+.skill-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.skill:hover {
+    background: #38bdf8;
+    color: #0f172a;
+    transform: scale(1.08);
+}
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.project-card {
+    background: #2f1e3b;
+    padding: 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+.project-card h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+.project-card p {
+    color: #cbd5e1;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.project-card a {
+    color: #38bdf8;
+}
+.contact p {
+    margin-bottom: 20px;
+}
+.contact button {
+    background: #38bdf8;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111c33;
+    color: #cbd5e1;
+}
+.hero-image{
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+}
